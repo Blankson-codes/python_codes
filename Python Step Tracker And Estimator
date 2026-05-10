@@ -1,0 +1,15 @@
+def
+step_mission_control(current_steps):
+goal = 15000
+# Average step length is approx 0.8 metres (2.5 feet)
+step_length_metres = 0.8
+remaining =goal -current_steps distance_km = (current_steps * step_length_metres)/100
+print(f"---Step Status for Blankson----")
+print(f"Current Count:[current_steps:,}")
+if current-steps >= goal:
+print("Goal Acheivied!)
+else :
+percent = (current_steps / goal) *100
+print(f"Progress: {percent :.If}%")
+print(f"Remaining:{remaining:,} steps to reach 15k.")
+print(f"Distance Covered:{distance_km:2f} km")  
